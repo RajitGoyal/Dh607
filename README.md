@@ -12,7 +12,6 @@ Full write-up with all numbers, figures, and interpretation: **[`results/PROJECT
 - **Bulk RNA-seq** — GSE125583, fusiform gyrus
 - **snRNA-seq** — SEA-AD (Allen Institute), middle temporal gyrus, as donor-level pseudobulk
 
-Exact accessions, sample counts, and the reasoning for each choice are in [`CLAUDE.md`](CLAUDE.md).
 
 **Raw data is not included in this repo** — it totals several GB (some single files
 exceed GitHub's 100 MB limit) and is already public on GEO/SEA-AD. `CLAUDE.md` and
