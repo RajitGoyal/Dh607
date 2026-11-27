@@ -14,8 +14,7 @@ Full write-up with all numbers, figures, and interpretation: **[`results/PROJECT
 
 
 **Raw data is not included in this repo** — it totals several GB (some single files
-exceed GitHub's 100 MB limit) and is already public on GEO/SEA-AD. `CLAUDE.md` and
-`scripts/step1_*` / `step2a_*` / `step3a_*` / `step4a_*` show how to re-download it.
+exceed GitHub's 100 MB limit) and is already public on GEO/SEA-AD.
 
 ## What's in this repo
 | Folder | Contents |
