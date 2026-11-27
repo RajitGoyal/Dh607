@@ -1,0 +1,27 @@
+# Python virtual environment and pip cache — not your work, and large.
+# Anyone can rebuild this from scripts/ + the package list.
+venv/
+pip_cache/
+__pycache__/
+*.pyc
+
+# Raw downloaded data (several GB total; a few single files are 300-460 MB,
+# which GitHub refuses outright above 100 MB). This data is public on
+# GEO / SEA-AD anyway — CLAUDE.md lists the exact accessions to re-download it.
+data/
+
+# A duplicate zip of the results/ folder — no need to store it twice.
+results.zip
+
+# Professor's lecture PDFs — course material, not your own work.
+Lecture_slides/
+
+# Excluded by request
+CLAUDE.md
+DH607_AD_CrossTechnology_Project_Handover.md
+untitled49.py
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,11 @@
+dataset,rows in result file,MT-/MTRNR2L removed,no Ensembl ID,ambiguous (duplicated Ensembl) rows,"genes used (tested, unique Ensembl)"
+Microarray,21664,0,1494,28,20142
+Microarray_adj,21656,0,1494,28,20134
+Bulk,19108,4,1624,90,17385
+Bulk_adj,19100,4,1624,90,17382
+Excitatory,29986,21,0,0,29963
+Inhibitory,25774,18,0,0,25756
+Astrocyte,18513,15,0,0,18493
+Microglia,14234,15,0,0,14218
+Oligodendrocyte,17116,15,0,0,17099
+OPC,15590,15,0,0,15574

@@ -1,0 +1,6 @@
+step,genes
+FDR<0.05 in microarray,11548
+"+ FDR<0.05 in bulk RNA-seq, same direction",5654
++ p<0.05 same direction in SEA-AD neurons (Tier 1 supporting),1529
++ FDR<0.05 same direction in SEA-AD neurons (Tier 1 main),648
+"+ survives cell-mix adjustment in both bulk datasets (Tier 2, main)",108

@@ -1,0 +1,9 @@
+cell type,rule,genes,higher in AD,lower in AD,Tier 2
+Astrocyte,main,16,14,2,3
+Astrocyte,supporting,623,393,230,116
+Microglia,main,71,51,20,11
+Microglia,supporting,514,244,270,50
+Oligodendrocyte,main,15,14,1,6
+Oligodendrocyte,supporting,461,286,175,71
+OPC,main,10,10,0,4
+OPC,supporting,350,212,138,41

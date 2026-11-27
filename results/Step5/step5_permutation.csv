@@ -1,0 +1,3 @@
+set,observed,expected by chance (mean),SD,95th percentile,"max in 1,000 shuffles",fold enrichment,permutations >= observed,p-value
+Tier 1 main,648,196.345,13.489920420556711,219.0,236,3.3003132241717386,0,0.000999000999000999
+Tier 2,108,19.454,4.44518207092169,27.0,34,5.551557520304307,0,0.000999000999000999

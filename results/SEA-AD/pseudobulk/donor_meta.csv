@@ -1,0 +1,85 @@
+Donor ID,Sex,Age at Death,Overall AD neuropathological Change,Braak,APOE Genotype,PMI,RIN
+H20.33.011,Female,93.0,High,Braak V,3/4,6.0,9.07
+H20.33.012,Female,91.0,Low,Braak III,3/3,7.716666666666667,8.75
+H20.33.013,Male,94.0,Intermediate,Braak IV,3/3,4.5,9.08
+H20.33.016,Female,93.0,Intermediate,Braak IV,2/3,7.7333333333333,8.82
+H20.33.014,Female,82.0,Intermediate,Braak IV,3/3,7.4,8.67
+H20.33.015,Male,88.0,Intermediate,Braak V,3/3,11.416666666667,8.57
+H20.33.018,Female,81.0,High,Braak VI,3/4,4.5,9.55
+H20.33.019,Female,87.0,Intermediate,Braak III,3/4,11.1,8.65
+H20.33.017,Male,69.0,High,Braak VI,3/3,5.5,8.82
+H20.33.020,Male,81.0,High,Braak VI,4/4,6.633333333333334,8.98
+H21.33.001,Male,80.0,Low,Braak III,2/3,9.6,8.1
+H19.33.004,Female,80.0,Not AD,Braak IV,3/3,8.1333333333333,8.33
+H20.33.029,Female,91.0,High,Braak V,3/3,6.1,9.43
+H20.33.031,Female,87.0,High,Braak VI,3/3,7.916666666666667,8.85
+H20.33.035,Female,99.0,Not AD,Braak IV,3/3,4.6,9.04
+H20.33.040,Male,98.0,Intermediate,Braak IV,3/3,5.03,9.17
+H20.33.025,Male,94.0,High,Braak V,3/3,4.5,9.43
+H21.33.003,Male,78.0,Not AD,Braak 0,3/3,10.0,9.6
+H20.33.001,Male,82.0,Low,Braak IV,3/3,7.7,8.6
+H21.33.002,Female,70.0,High,Braak VI,3/4,3.2,9.18
+H21.33.004,Male,93.0,Not AD,Braak II,2/3,5.0,9.17
+H20.33.027,Female,99.0,Intermediate,Braak IV,3/3,9.233333333333333,8.87
+H20.33.024,Male,90.0,Intermediate,Braak V,3/3,3.5,9.5
+H20.33.039,Female,96.0,High,Braak V,3/3,10.3,9.48
+H21.33.014,Male,92.0,Intermediate,Braak IV,2/3,9.5,9.57
+H20.33.002,Female,97.0,Not AD,Braak IV,2/3,4.333333333333333,7.87
+H21.33.006,Male,97.0,Intermediate,Braak IV,3/4,9.8,8.63
+H21.33.023,Male,102.0,Not AD,Braak IV,3/3,7.833333333333333,9.28
+H21.33.011,Female,83.0,Not AD,Braak IV,3/3,3.6,9.3
+H20.33.004,Male,86.0,High,Braak V,3/4,8.833333333333334,7.83
+H21.33.013,Female,94.0,High,Braak V,3/4,7.3,9.07
+H21.33.005,Male,95.0,Intermediate,Braak V,3/3,10.2,7.43
+H21.33.022,Female,82.0,Intermediate,Braak VI,3/3,4.833333333333333,8.0
+H21.33.012,Female,93.0,Intermediate,Braak IV,2/4,5.0,8.58
+H21.33.007,Female,86.0,High,Braak V,3/3,5.6,8.33
+H21.33.019,Male,75.0,Low,Braak 0,2/3,10.016666666666667,9.43
+H21.33.015,Male,98.0,Low,Braak IV,3/3,4.1,8.83
+H21.33.021,Male,99.0,Intermediate,Braak III,3/3,6.9,9.37
+H21.33.010,Female,93.0,High,Braak VI,3/3,9.6,7.52
+H21.33.018,Female,89.0,Low,Braak II,3/3,10.233333333333333,9.27
+H20.33.036,Female,100.0,High,Braak V,2/3,10.6,8.63
+H20.33.037,Female,96.0,High,Braak V,3/3,10.0,8.63
+H20.33.008,Female,92.0,High,Braak V,3/4,7.0,8.68
+H21.33.020,Male,82.0,High,Braak V,3/3,10.8,3.43
+H20.33.043,Male,85.0,Intermediate,Braak IV,4/4,4.5,9.37
+H21.33.016,Female,94.0,Low,Braak IV,3/3,5.5,7.2
+H20.33.028,Female,94.0,High,Braak V,3/3,7.4,7.9
+H20.33.005,Female,99.0,Intermediate,Braak IV,2/3,7.6,8.4
+H21.33.008,Female,91.0,High,Braak V,3/3,5.0,5.93
+H21.33.009,Female,65.0,High,Braak VI,4/4,6.2,6.9
+H20.33.026,Female,75.0,High,Braak VI,4/4,7.0,9.53
+H20.33.033,Male,68.0,High,Braak VI,3/3,6.5,7.93
+H21.33.017,Female,92.0,High,Braak V,3/3,3.5,6.97
+H21.33.030,Male,89.0,Intermediate,Braak III,3/4,5.5,8.67
+H21.33.025,Female,88.0,Intermediate,Braak IV,3/3,8.6,8.92
+H21.33.026,Female,90.0,High,Braak V,3/4,4.1,8.67
+H21.33.031,Male,84.0,High,Braak V,3/4,8.9,8.43
+H20.33.045,Female,77.0,High,Braak VI,4/4,3.3,8.15
+H21.33.029,Male,89.0,High,Braak V,2/4,11.033333333333331,7.2
+H20.33.032,Male,98.0,High,Braak V,3/3,6.9166666666667,9.45
+H21.33.028,Male,72.0,Low,Braak II,3/3,8.3,6.73
+H20.33.034,Female,85.0,Intermediate,Braak IV,2/2,10.016666666667,8.98
+H21.33.033,Female,83.0,High,Braak V,3/4,8.2,5.6
+H20.33.044,Male,81.0,Not AD,Braak V,2/3,4.7,9.2
+H21.33.027,Male,92.0,High,Braak V,3/4,6.3,7.93
+H20.33.041,Female,91.0,High,Braak V,3/3,5.916666666666667,8.43
+H20.33.030,Female,86.0,High,Braak V,3/4,6.0,8.65
+H21.33.035,Female,97.0,High,Braak V,3/3,4.8,8.27
+H21.33.034,Female,90.0,High,Braak VI,3/4,10.8,2.9
+H21.33.042,Female,91.0,High,Braak V,4/4,8.1,6.23
+H21.33.041,Female,98.0,Not AD,Braak IV,2/3,7.5,7.57
+H21.33.036,Female,93.0,High,Braak V,3/3,4.0,7.03
+H21.33.038,Female,84.0,Low,Braak III,3/3,11.0,7.27
+H21.33.032,Female,98.0,Low,Braak IV,3/3,5.0,8.03
+H21.33.039,Female,88.0,High,Braak V,3/3,6.5,7.2
+H21.33.037,Female,88.0,Low,Braak IV,2/3,6.5,6.67
+H21.33.040,Male,83.0,High,Braak V,3/4,5.6,7.37
+H20.33.038,Female,90.0,High,Braak V,3/3,6.2,6.3
+H21.33.043,Female,95.0,Low,Braak II,3/3,4.4,7.27
+H20.33.046,Male,94.0,High,Braak VI,3/3,8.0,5.67
+H21.33.044,Female,88.0,Intermediate,Braak VI,3/3,7.0,8.63
+H21.33.047,Male,90.0,Intermediate,Braak V,3/3,4.4,8.7
+H21.33.046,Male,97.0,High,Braak V,3/3,7.0,7.28
+H21.33.045,Female,94.0,High,Braak VI,3/4,4.0,6.55

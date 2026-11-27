@@ -1,0 +1,7 @@
+cell type,donors,AD,Control,genes tested,FDR<0.05,up,down,raw p<0.05
+Excitatory,63,42,21,29984,4048,1762,2286,9855
+Inhibitory,62,41,21,25774,2124,853,1271,7152
+Astrocyte,63,42,21,18508,93,70,23,3032
+Microglia,63,42,21,14233,245,164,81,2257
+Oligodendrocyte,60,39,21,17114,49,40,9,2447
+OPC,61,40,21,15589,45,43,2,1863

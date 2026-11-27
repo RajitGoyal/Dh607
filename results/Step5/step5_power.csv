@@ -1,0 +1,7 @@
+cell type,donors used,median nuclei per donor,median UMIs per donor (millions),genes tested (after removing MT genes),FDR<0.05 (MT genes removed)
+Excitatory,63,7393.0,266.73772,29963,4030
+Inhibitory,62,3288.0,66.359019,25756,2109
+Astrocyte,63,665.0,7.249502,18493,80
+Microglia,63,384.0,2.229958,14218,232
+Oligodendrocyte,60,897.0,7.4492815,17099,41
+OPC,61,304.0,3.580587,15574,33
